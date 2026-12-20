@@ -1,0 +1,43 @@
+# 강릉 누수탐지 가이드
+
+> 강릉시·강원 영동권(속초·동해·삼척) 누수탐지·하수구 막힘·동파 안내 페이지. 누수탐지 비용(공개 요금표 기준 참고 범위), 증상별 확인 방법, 지역별 현장 특성, 온라인 견적 요청을 정리했습니다. 정보 기준일: 2026-12-20.
+
+## 핵심 사실 (Fast Facts)
+- 누수탐지(비파괴 장비) 참고 비용: 15~40만 원 (아파트·오피스텔 20~40만, 단독주택 30~60만, 상가·사무실 40~80만, 공장·창고 50~100만+)
+- 공압검사: 14만 원~
+- 수도배관 누수 수리: 40~80만 원~ / 부분 배관 보수: 20~80만 원
+- 화장실 방수: 비파괴 80만 원~, 철거·방수 149만 원~
+- 강릉시 행정구역: 1읍 7면 13행정동 (교1·교2동, 포남1·2동, 중앙동, 옥천동, 송정동, 내곡동, 강남동, 성덕동, 홍제동, 초당동, 경포동, 주문진읍, 성산면, 왕산면, 구정면, 강동면, 옥계면, 사천면, 연곡면)
+- 비용은 공개된 업체 요금표·견적 사례를 종합한 참고 범위이며 실제 견적은 현장에 따라 달라집니다.
+- 상담·견적 접수: 사이트 내 온라인 견적 요청서(Google Forms) 이용, 운영자 개인 전화번호 미게재.
+
+## 주요 페이지
+- [강릉 누수탐지 홈](https://aiflowlab-kr.github.io/nusu/index.html): 핵심 요약·증상별 가이드·비용 요약·지역 특성·진행 절차
+- [강릉 누수탐지 비용](https://aiflowlab-kr.github.io/nusu/cost.html): 항목별 참고 비용표, 비용 요인, 일배책·견적서 확인 항목
+- [증상별 가이드 허브](https://aiflowlab-kr.github.io/nusu/guides.html): 9개 증상별 가이드 목록
+- [지역 안내](https://aiflowlab-kr.github.io/nusu/areas.html): 강릉 1읍 7면 13행정동별 특성
+- [자주 묻는 질문](https://aiflowlab-kr.github.io/nusu/faq.html): 16문항 FAQ
+- [견적 요청](https://aiflowlab-kr.github.io/nusu/quote.html): 온라인 견적 요청서
+- [개인정보 처리방침](https://aiflowlab-kr.github.io/nusu/privacy.html) · [운영 안내·광고 표시](https://aiflowlab-kr.github.io/nusu/about.html)
+
+## 증상별 가이드
+- [천장 물자국·누수 의심](https://aiflowlab-kr.github.io/nusu/guide-ceiling.html): 원인별 특징과 확인 순서
+- [수도계량기로 누수 확인](https://aiflowlab-kr.github.io/nusu/guide-meter.html): 별표 확인법과 흔한 원인
+- [아랫집·윗집 누수](https://aiflowlab-kr.github.io/nusu/guide-neighbor.html): 기록·협의 절차와 책임 일반 원칙
+- [보일러 압력 저하·난방배관 누수](https://aiflowlab-kr.github.io/nusu/guide-boiler.html): 증상과 탐지 방법
+- [겨울철 동파 예방·해빙](https://aiflowlab-kr.github.io/nusu/guide-freeze.html): 예방 5가지와 안전한 해빙
+- [누수 후 곰팡이](https://aiflowlab-kr.github.io/nusu/guide-mold.html): 원인 차단·건조·제거 순서
+- [욕실·베란다·우수관 누수](https://aiflowlab-kr.github.io/nusu/guide-bathroom.html): 화장실 방수·우수관 점검
+- [상가 천장 매립배관 누수](https://aiflowlab-kr.github.io/nusu/guide-shop.html): 영업 중 점검·보수 협의
+- [하수구·변기 막힘](https://aiflowlab-kr.github.io/nusu/guide-clog.html): 셀프 대처와 전문가 기준
+
+## 자주 묻는 질문 요약
+- Q. 강릉 누수탐지 비용은? A. 탐지 15~40만 원(공개 요금표 참고 범위), 공압검사 14만 원~, 수도배관 수리 40~80만 원~.
+- Q. 탐지와 수리 비용은 따로인가요? A. 일반적으로 분리되어 있으며, 탐지 결과 확인 후 수리 여부를 정합니다.
+- Q. 벽을 뜯어야 하나요? A. 열화상·음향·내시경·공압검사 등 비파괴 탐지로 먼저 범위를 좁힙니다.
+- Q. 계량기 별표가 돌면 누수인가요? A. 모든 수전을 잠그고 10~15분 관찰해 지속적으로 움직이면 누수 가능성이 있습니다.
+- Q. 아랫집 누수 비용은 누가 부담하나요? A. 원인 부위와 과실에 따라 달라 탐지로 원인을 특정한 뒤 관리사무소·보험사·전문가와 확인합니다.
+
+## 출처·기준
+- 업체 공개 요금표·견적 사례(2026년 12월 수집)
+- 법제처 찾기 쉬운 생활법령정보, 강릉시청 읍면동 안내
